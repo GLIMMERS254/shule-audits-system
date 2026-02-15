@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Shule Audits Login</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<h2>Login</h2>
+<input type="email" id="loginEmail" placeholder="Email"><br>
+<input type="password" id="loginPassword" placeholder="Password"><br>
+<button onclick="login()">Login</button>
+
+<h2>Register</h2>
+<input type="email" id="regEmail" placeholder="Email"><br>
+<input type="password" id="regPassword" placeholder="Password"><br>
+
+<select id="role">
+  <option value="admin">Admin</option>
+  <option value="library">Library</option>
+  <option value="stores">Stores</option>
+</select>
+
+<button onclick="register()">Register</button>
+
+<script type="module" src="js/auth.js"></script>
+</body>
+</html>
